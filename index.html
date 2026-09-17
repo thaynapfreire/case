@@ -191,6 +191,8 @@ padding:4px 10px;
 .si-tag { font-size:9px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--ink4); margin-bottom:5px; }
 .si-title { font-size:12px; font-weight:600; color:var(--navy); margin-bottom:4px; }
 .si-desc { font-size:11px; font-weight:300; color:var(--ink3); line-height:1.55; }
+.proj-row { display:grid; grid-template-columns:1fr auto; gap:24px; align-items:center; }
+.proj-sep { height:1px; background:var(--line); margin:24px 0; }
 .verbatim { background:var(--bg); border:1.5px solid var(--line); border-radius:10px; padding:14px; margin-top:14px; }
 .vb-tag { font-size:9px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--blue); margin-bottom:6px; }
 .vb-text { font-size:13px; font-weight:300; font-style:italic; color:var(--navy); line-height:1.65; }
@@ -244,6 +246,7 @@ nav { padding:0 20px; }
 .two-col-grid { grid-template-columns:1fr; }
 .exp-card { grid-template-columns:1fr; }
 .sol-pair { grid-template-columns:1fr; }
+.proj-row { grid-template-columns:1fr; }
 footer { padding:40px 20px; }
 }
 </style>
@@ -308,9 +311,9 @@ Trabalho bem na interface entre negócio e dados: traduzo perguntas de Produto, 
 Minha trajetória passa por UX Research, Product Analytics e Business Intelligence. Foi
 nessa interseção que descobri onde gero mais valor: entender o comportamento do cliente
 a fundo e transformar isso em decisão de negócio.<br><br>
-Hoje atuo como Analista de Dados na Caixa Econômica Federal, extraindo e tratando dados
-via SQL, construindo dashboards e indicadores para acompanhamento de KPIs estratégicos e
-traduzindo análises técnicas em recomendações claras para stakeholders.<br><br>
+Hoje atuo como Analista de Dados na Caixa Econômica Federal, com bancos de dados
+transacionais: trato a base como produto, estruturo demandas ambíguas em requisitos claros
+de dados e traduzo diagnóstico técnico em recomendações claras para stakeholders.<br><br>
 Gosto de ir além do número: não me basta acompanhar uma métrica, quero entender o que
 ela está dizendo, onde está a fricção real e como o produto pode evoluir a partir disso.
 Uso SQL e ambiente cloud (AWS) no dia a dia para explorar dados e transformar
@@ -439,9 +442,39 @@ fornecer o status do repasse.<br><br>
 </div>
 </div>
 <div class="bc" style="border-radius:var(--r); margin-top:3px;">
-<div class="bc-lbl">Projeto Complementar</div>
+<div class="bc-lbl">Projetos Complementares</div>
 <div class="bc-div"></div>
-<div style="display:grid; grid-template-columns:1fr auto; gap:24px; align-items:center;">
+<div class="proj-row">
+<div>
+<div class="tag-row">
+<span class="tag-mini q1">Dados públicos</span>
+<span class="tag-mini q1">Modelos preditivos</span>
+<span class="tag-mini q2">Personas</span>
+</div>
+<h3>Dashboard: Análise de Dados do Consumidor de Bancos Brasileiros</h3>
+<p>
+Dashboard autoral que lê em paralelo três fontes públicas (Banco Central, Consumidor.gov.br e Reclame Aqui)
+para entender o atrito entre pessoa física e instituição financeira. O principal achado: <strong>as três fontes
+não apontam os mesmos bancos</strong>, o que mostra que a metodologia de cada base pesa tanto quanto o banco no resultado.
+Na versão 2 adicionei uma <strong>camada preditiva</strong> com três modelos, cada um declarando o que assume,
+quanto erra e o que não consegue prever.
+</p>
+<div class="slist" style="margin-top:14px;">
+<div class="sitem"><span class="snum">1</span><p><strong>Simulador de risco de inadimplência:</strong> regressão logística calibrada nas marginais do Banco Central por ajuste proporcional iterativo, reconstruindo 30 combinações de perfil (idade, região e CadÚnico) sem acesso a microdados</p></div>
+<div class="sitem"><span class="snum">2</span><p><strong>Projeção de clientes por modalidade:</strong> envelope de três cenários até 2027 (tendência, desaceleração e estagnação), com a coluna de 2025 pré registrada para medir o erro fora da amostra</p></div>
+<div class="sitem"><span class="snum">3</span><p><strong>Validação antes de prever:</strong> testei a persistência do ranking do Banco Central (Spearman de 0,80 com n igual a 5, p igual a 0,067) e, por não ser significativo, a previsão do 3º trimestre ficou de fora</p></div>
+</div>
+</div>
+<div class="sol-pair" style="grid-template-columns:1fr; min-width:180px;">
+<div class="sol-item">
+<div class="si-tag">Dashboard</div>
+<div class="si-title">Análise + Predição</div>
+<div class="si-desc"><a href="analise-consumidor-bancos-v2.html" target="_blank" style="color:var(--blue);">Ver dashboard</a></div>
+</div>
+</div>
+</div>
+<div class="proj-sep"></div>
+<div class="proj-row">
 <div>
 <h3>Workshop de IA: Do Zero ao MVP</h3>
 <p>
@@ -474,15 +507,15 @@ product discovery) e slides explicando conceitos como tokenização de forma ace
 <div class="exp-list">
 <div class="exp-card reveal">
 <div>
-<p class="exp-role">Data Analyst (Estágio)</p>
-<p class="exp-co">Caixa Econômica Federal</p>
+<p class="exp-role">Analista de Dados (Estágio)</p>
+<p class="exp-co">Caixa Econômica Federal · Bancos de Dados Transacionais</p>
 <ul class="blist">
-<li>Extração e tratamento de dados via <strong>SQL</strong> para análises de performance e suporte à tomada de decisão das áreas de negócio</li>
-<li>Construção e manutenção de <strong>dashboards e indicadores</strong> para acompanhamento contínuo de KPIs estratégicos</li>
-<li>Estruturação de problemas de negócio ambíguos em análises data-driven, definindo métricas, recortes e hipóteses de investigação</li>
-<li>Elaboração de <strong>apresentações gerenciais e executivas</strong>, traduzindo análises técnicas em recomendações claras para stakeholders</li>
-<li>Interlocução com times multidisciplinares para alinhar prioridades e garantir que as análises respondam às perguntas reais do negócio</li>
-<li>Otimização de processos de coleta e organização de dados, com uso de <strong>IA generativa</strong> para automatizar etapas repetitivas e reduzir o tempo de entrega das análises</li>
+<li>Administração de <strong>bancos de dados transacionais</strong> tratando a base como produto: o cliente é a área de negócio e a decisão é sobre como o dado precisa estar estruturado e disponível para sustentar o que ela precisa responder</li>
+<li>Decido e sustento como as bases transacionais servem ao negócio, equilibrando o que cada área pede com <strong>integridade, consistência e rastreabilidade</strong> da informação</li>
+<li>Estruturo demandas ambíguas em <strong>requisitos claros de dados</strong>, definindo o que precisa ser medido, com qual recorte e com qual nível de confiabilidade, para áreas que chegam com a pergunta ainda mal formulada</li>
+<li>Traduzo diagnóstico técnico em recomendação clara para stakeholders, em <strong>apresentações gerenciais e executivas</strong> que entregam o que decidir e não apenas o que aconteceu</li>
+<li>Otimizo processos de coleta e organização de dados com uso de <strong>IA generativa</strong>, reduzindo o tempo entre a pergunta do negócio e a resposta</li>
+<li>Faço interlocução com times multidisciplinares para priorizar demandas sobre a base e garantir que cada entrega responda à pergunta real do negócio</li>
 </ul>
 </div>
 <p class="exp-period">Ago 2026 · Atual</p>
