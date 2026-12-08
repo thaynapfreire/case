@@ -446,6 +446,35 @@ fornecer o status do repasse.<br><br>
 <div class="proj-row">
 <div>
 <div class="tag-row">
+<span class="tag-mini q1">Machine Learning</span>
+<span class="tag-mini q1">Dados desbalanceados</span>
+<span class="tag-mini q2">Explicabilidade (SHAP)</span>
+</div>
+<h3>Detecção de Fraude em Cartão de Crédito</h3>
+<p>
+Modelos de classificação para detectar fraude em 284.807 transações de cartão, das quais só 0,17% são fraude.
+O ponto de partida: um modelo que nunca aponta fraude tem 99,83% de acurácia e não encontra nenhuma das 492 fraudes.
+Por isso comparei os modelos por <strong>recall, precisão e PR-AUC</strong>, e não por acurácia.
+Projeto desenvolvido no Bootcamp Santander · Dados com Python (DIO).
+</p>
+<div class="slist" style="margin-top:14px;">
+<div class="sitem"><span class="snum">1</span><p><strong>Modelos e balanceamento:</strong> comparei regressão logística, Random Forest e XGBoost, testando pesos por classe, undersampling, oversampling e SMOTE. O XGBoost com oversampling simples teve o melhor equilíbrio, à frente do SMOTE</p></div>
+<div class="sitem"><span class="snum">2</span><p><strong>Limiar definido por regra de negócio:</strong> o maior recall possível mantendo a precisão em pelo menos 85%. No teste, o modelo encontrou 74 de 95 fraudes com apenas 11 alarmes falsos em 56.651 transações normais</p></div>
+<div class="sitem"><span class="snum">3</span><p><strong>Explicabilidade com SHAP:</strong> identifiquei as variáveis que mais pesam na decisão e analisei casos de fraude perdida e de alarme falso, o que mostrou que o modelo depende demais de uma única variável</p></div>
+</div>
+</div>
+<div class="sol-pair" style="grid-template-columns:1fr; min-width:180px;">
+<div class="sol-item">
+<div class="si-tag">Notebook</div>
+<div class="si-title">Python + ML</div>
+<div class="si-desc"><a href="https://github.com/thaynapfreire/deteccao-fraude-cartao/blob/main/deteccao_fraude.ipynb" target="_blank" style="color:var(--blue);">Ver notebook</a> · <a href="https://github.com/thaynapfreire/deteccao-fraude-cartao" target="_blank" style="color:var(--blue);">Repositório</a></div>
+</div>
+</div>
+</div>
+<div class="proj-sep"></div>
+<div class="proj-row">
+<div>
+<div class="tag-row">
 <span class="tag-mini q1">Dados públicos</span>
 <span class="tag-mini q1">Modelos preditivos</span>
 <span class="tag-mini q2">Personas</span>
@@ -507,7 +536,7 @@ product discovery) e slides explicando conceitos como tokenização de forma ace
 <div class="exp-card reveal">
 <div>
 <p class="exp-role">AI Data Analyst (Estágio)</p>
-<p class="exp-co">Caixa Econômica Federal · Administração de Bancos de Dados</p>
+<p class="exp-co">Caixa Econômica Federal · Bancos de Dados Transacionais</p>
 <ul class="blist">
 <li>Ajudo a construir <strong>agentes de IA para modelagem de dados</strong> conceitual, lógica e física, com base no <strong>DAMA-DMBOK</strong></li>
 <li>Testo a qualidade dos agentes de dados para encontrar <strong>padrões e oportunidades de melhoria</strong> que atendam às necessidades dos DBAs</li>
@@ -524,7 +553,7 @@ product discovery) e slides explicando conceitos como tokenização de forma ace
 <div class="exp-card reveal">
 <div>
 <p class="exp-role">Analista de Produto (Estágio) · Produto & Dados</p>
-<p class="exp-co">Itaú Unibanco · Time de Pagamentos (Boletos e Arrecadação)</p>
+<p class="exp-co">Itaú Unibanco · Time de Pagamentos (Boletos)</p>
 <ul class="blist">
 <li>Extração, tratamento e análise de dados em <strong>ambiente cloud (AWS) com SQL</strong>, medindo funil e conversão em cada etapa do fluxo de pagamento e cruzando comportamento de uso com dados transacionais</li>
 <li>Construção e evolução de <strong>dashboards analíticos</strong> para acompanhamento de performance e indicadores da experiência do produto</li>
@@ -575,7 +604,7 @@ product discovery) e slides explicando conceitos como tokenização de forma ace
 <div>
 <div class="fc-entry">
 <p class="fc-title">Pós-graduação em Data Science e IA</p>
-<p class="fc-sub">UNIPDS · conclusão set/2027</p>
+<p class="fc-sub">UNIPDS · 2026 a 2027</p>
 </div>
 <div class="fc-entry">
 <p class="fc-title">Ciência de Dados</p>
@@ -587,12 +616,12 @@ product discovery) e slides explicando conceitos como tokenização de forma ace
 </div>
 <div class="fc-entry">
 <p class="fc-title">Gestão Pública</p>
-<p class="fc-sub">Faculdade Senac DF · 2018</p>
+<p class="fc-sub">Faculdade Senac DF · concluída em 2018</p>
 </div>
 </div>
 <div class="cert-grid">
 <div class="cert-item">
-<div><p class="cert-name">Bootcamp Santander · Dados com Python e IA</p><p class="cert-org">DIO · out a dez/2026</p></div>
+<div><p class="cert-name">Bootcamp Santander · Dados com Python</p><p class="cert-org">DIO · out a dez/2026</p></div>
 <span class="cert-year">2026</span>
 </div>
 <div class="cert-item">
